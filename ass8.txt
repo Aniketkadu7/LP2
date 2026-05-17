@@ -1,0 +1,6 @@
+start sender instance
+echo "Hello from Sender" > sample.txt
+cat sample.txt
+nano cloudkey.pem 
+chmod 400 cloudkey.pem
+scp -i cloudkey.pem sample.txt ubuntu@YOUR_PRIV_IP:/home/ubuntu/

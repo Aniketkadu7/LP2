@@ -1,0 +1,13 @@
+on aws console
+sudo apt update
+sudo apt install apache2 -y
+sudo systemctl start apache2
+sudo systemctl enable apache2
+cd /var/www/html
+sudo rm index.html
+sudo nano index.html
+
+// locally
+
+chmod 400 website-key.pem
+ssh -i website-key.pem ubuntu@YOUR_PUBLIC_IP

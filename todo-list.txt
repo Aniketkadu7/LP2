@@ -1,0 +1,14 @@
+1) sudo apt update -y
+2) curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash
+3) sudo apt install nodejs git -y
+4) git clone https://github.com/AbhiDevOps369/14.Todo-List
+6) npm install
+7) cd client
+8) npm install
+9) npm run build 
+10) cd ..
+11)
+nano .env
+MONGO_URI=mongodb+srv://Sersei7:susimnot321@cluster0.wsolr.mongodb.net/?appName=Cluster0/tasks?retryWrites=true&w=majority
+PORT=3000
+12) nohup node server.js &
