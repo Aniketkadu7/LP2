@@ -10,6 +10,6 @@
 10) cd ..
 11)
 nano .env
-MONGO_URI=mongodb+srv://Sersei7:susimnot321@cluster0.wsolr.mongodb.net/?appName=Cluster0/products?retryWrites=true&w=majority
+MONGO_URI=mongodb+srv://username:password@cluster0.wsolr.mongodb.net/?appName=Cluster0/products?retryWrites=true&w=majority
 PORT=3000
 12) nohup node server.js &
